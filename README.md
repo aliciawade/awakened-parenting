@@ -51,11 +51,11 @@ Do not invent testimonials, statistics, credentials, or results. This site curre
 
 Every buy link and both form endpoints live in **one file**: `js/store-config.js`.
 
-The Awakened Parenting Volume I Family Workbook is `$24`. Its buy button currently opens the Whop store:
+The Awakened Parenting Volume I Family Workbook is `$24`. Its buy button opens the live Whop product page:
 
-`https://whop.com/the-witch-ology-and-alchemy-institution/`
+`https://whop.com/the-witch-ology-and-alchemy-institution/awakened-parenting-volume-i-family-workbook/`
 
-When an exact Whop product URL is ready, change only that product’s `url` in `js/store-config.js`.
+Change only that product’s `url` in `js/store-config.js` if the product address changes.
 
 Membership tiers keep the prices published on the old home page:
 

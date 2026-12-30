@@ -4,8 +4,7 @@
  * Change buy links and form endpoints here only. Do not put secret keys in this file.
  *
  * Workbook:
- *   products["awakened-parenting-vol-1"].url may point at the Whop store
- *   until an exact product URL is ready.
+ *   products["awakened-parenting-vol-1"].url is the live Whop product page.
  *
  * Memberships and other offers:
  *   Show a buy button only when stripePaymentLink is a non-empty URL
@@ -37,7 +36,7 @@ window.AWAKENED_PARENTING_STORE = {
       name: "Awakened Parenting: Volume I Family Workbook",
       price: "$24",
       status: "available",
-      url: "https://whop.com/the-witch-ology-and-alchemy-institution/",
+      url: "https://whop.com/the-witch-ology-and-alchemy-institution/awakened-parenting-volume-i-family-workbook/",
       stripePaymentLink: null
     },
     "welcome-doorstep": {

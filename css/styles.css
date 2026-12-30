@@ -210,6 +210,11 @@ a:hover {
   color: var(--white);
 }
 
+.hero .eyebrow {
+  color: #ffe08a;
+  text-shadow: 0 1px 2px rgba(16, 24, 36, 0.85);
+}
+
 .page-hero {
   padding: 3rem 0 1.6rem;
 }
